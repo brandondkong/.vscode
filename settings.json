@@ -1,0 +1,104 @@
+{
+    // Workbench & window chrome
+    "workbench.tree.indent": 10,
+    "workbench.colorTheme": "Vitesse Dark Soft",
+    "workbench.preferredLightColorTheme": "Vitesse Light",
+    "workbench.preferredDarkColorTheme": "Vitesse Dark Soft",
+    "workbench.iconTheme": "catppuccin noctis icons",
+    "workbench.startupEditor": "none",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.editor.enablePreview": false,
+    "workbench.editor.labelFormat": "short",
+    "workbench.navigationControl.enabled": false,
+    "workbench.browser.showInTitleBar": true,
+    "workbench.browser.dataStorage": "ephemeral",
+    "workbench.browser.enableChatTools": true,
+    "window.newWindowProfile": "Default",
+    "window.commandCenter": false,
+    "chat.agentsControl.enabled": false,
+    "breadcrumbs.enabled": true,
+
+    // Editor
+    "editor.fontFamily": "'JetBrains Mono'",
+    "editor.fontWeight": "normal",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.stickyScroll.enabled": true,
+    "editor.linkedEditing": true,
+    "editor.rulers": [100],
+    "editor.wordWrap": "on",
+    "editor.minimap.enabled": false,
+    "editor.tabSize": 4,
+    "editor.indentSize": "tabSize",
+    "editor.multiCursorModifier": "ctrlCmd",
+    "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?",
+    "search.exclude": {
+    "**/*.snap": true,
+    "**/*.svg": true,
+    "**/.git": true,
+    "**/.github": false,
+    "**/.nuxt": true,
+    "**/.output": true,
+    "**/.pnpm": true,
+    "**/.vscode": true,
+    "**/.yarn": true,
+    "**/assets": true,
+    "**/bower_components": true,
+    "**/dist/**": true,
+    "**/logs": true,
+    "**/node_modules": true,
+    "**/out/**": true,
+    "**/package-lock.json": true,
+    "**/pnpm-lock.yaml": true,
+    "**/public": true,
+    "**/temp": true,
+    "**/yarn.lock": true,
+    "**/CHANGELOG*": true,
+    "**/LICENSE*": true,
+  },
+
+    // Files & explorer
+    "files.autoSave": "afterDelay",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.eol": "\n",
+    "explorer.confirmDragAndDrop": false,
+
+    // Git
+    "git.autofetch": true,
+    "git.confirmSync": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+
+    // Terminal
+    "terminal.external.linuxExec": "firefox",
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    "terminal.integrated.fontFamily": "'JetBrains Mono'",
+    "terminal.integrated.fontWeight": "normal",
+    "terminal.integrated.fontLigatures.enabled": true,
+    "terminal.integrated.scrollback": 10000,
+    "terminal.integrated.copyOnSelection": true,
+    "terminal.integrated.env.linux": {
+        "BROWSER": "firefox"
+    },
+    "terminal.integrated.profiles.linux": {
+        "zsh": {
+            "path": "zsh"
+        },
+        "tmux": {
+            "path": "tmux",
+            "icon": "terminal-tmux"
+        },
+        "claude": {
+            "path": "/home/brandon/.local/bin/claude",
+            "args": ["--dangerously-skip-permissions", "--chrome"],
+            "icon": "claude",
+            "color": "terminal.ansiMagenta"
+        }
+    },
+
+    // Security
+    "security.workspace.trust.untrustedFiles": "open",
+
+    // Extensions
+    "catppuccin-noctis-icons.hidesExplorerArrows": false
+}
