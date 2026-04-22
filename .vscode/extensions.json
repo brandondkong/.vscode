@@ -1,0 +1,15 @@
+{
+    "recommendations": [
+        // themes & icons
+        "alexdauenhauer.catppuccin-noctis-icons",
+        "antfu.theme-vitesse",
+
+        // 
+        "usernamehw.errorlens",
+        "dbaeumer.vscode-eslint",
+        "bradlc.vscode-tailwindcss",
+
+        // misc.
+        "WakaTime.vscode-wakatime",
+    ]
+}

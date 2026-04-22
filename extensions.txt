@@ -1,0 +1,11 @@
+# Themes & icons
+alexdauenhauer.catppuccin-noctis-icons
+antfu.theme-vitesse
+
+# Linters & IDE helpers
+usernamehw.errorlens
+dbaeumer.vscode-eslint
+bradlc.vscode-tailwindcss
+
+# Misc
+WakaTime.vscode-wakatime
